@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Miesto predpovede",
+        "description": "Vyber miesto na shmu.sk (napr. stránka Meteogram ECMWF), skopíruj z adresy číslo za `nwp_mesto=` alebo vlož celú adresu. Funguje len pre miesta na Slovensku.",
+        "data": {
+          "location_name": "Názov miesta",
+          "location_id": "ID miesta SHMÚ alebo adresa"
+        }
+      }
+    },
+    "error": {
+      "invalid_id": "Neplatné ID – zadaj číslo alebo adresu s nwp_mesto=",
+      "unknown_location": "Pre toto ID SHMÚ nemá žiadny meteogram",
+      "cannot_connect": "Nepodarilo sa spojiť so shmu.sk"
+    },
+    "abort": {
+      "already_configured": "Toto miesto už je pridané"
+    }
+  },
+  "entity": {
+    "image": {
+      "ecmwf": {
+        "name": "ECMWF meteogram (10 dní)"
+      },
+      "ecmwf_eps": {
+        "name": "ECMWF EPS epsgram"
+      },
+      "aladin": {
+        "name": "ALADIN meteogram"
+      },
+      "alaef": {
+        "name": "A-LAEF epsgram"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Forecast location",
+        "description": "Pick a place on shmu.sk (e.g. the ECMWF meteogram page) and copy the number after `nwp_mesto=` from the address, or paste the whole address. Only locations in Slovakia are available.",
+        "data": {
+          "location_name": "Location name",
+          "location_id": "SHMÚ location ID or URL"
+        }
+      }
+    },
+    "error": {
+      "invalid_id": "Invalid ID – enter a number or a URL containing nwp_mesto=",
+      "unknown_location": "SHMÚ has no meteogram for this ID",
+      "cannot_connect": "Cannot connect to shmu.sk"
+    },
+    "abort": {
+      "already_configured": "This location is already configured"
+    }
+  },
+  "entity": {
+    "image": {
+      "ecmwf": {
+        "name": "ECMWF meteogram (10 days)"
+      },
+      "ecmwf_eps": {
+        "name": "ECMWF EPS epsgram"
+      },
+      "aladin": {
+        "name": "ALADIN meteogram"
+      },
+      "alaef": {
+        "name": "A-LAEF epsgram"
+      }
+    }
+  }
+}
